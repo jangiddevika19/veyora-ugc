@@ -4,7 +4,7 @@ Save your five MP4 files in this folder using these exact names:
 
 | Video | File name |
 | --- | --- |
-| Swiss Beauty – Cream It Up Blush (Natural Flush) | `swiss-beauty-cream-it-up-blush.mp4` |
+| Swiss Beauty – Cream It Up Blush (Natural Blush) | `swiss-beauty-cream-it-up-blush.mp4` |
 | Stay All Day – Supple Pink Liquid Lipstick | `stay-all-day-supple-pink-liquid-lipstick.mp4` |
 | The Derma Co – Vitamin C Face Serum | `the-derma-co-vitamin-c-face-serum.mp4` |
 | The Derma Co – Sunscreen | `the-derma-co-sunscreen.mp4` |
