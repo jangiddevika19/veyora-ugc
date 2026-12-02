@@ -54,7 +54,7 @@ export const work = {
     {
       id: 'swiss-beauty',
       brand: 'Swiss Beauty',
-      product: 'Cream It Up Blush (Natural Flush)',
+      product: 'Cream It Up Blush (Natural Blush)',
       file: 'swiss-beauty-cream-it-up-blush.mp4',
       icon: 'blush',
     },
