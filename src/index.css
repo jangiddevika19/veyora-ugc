@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory font-sans font-light text-cocoa antialiased;
+  }
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+  ::selection {
+    @apply bg-blush-200 text-cocoa;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-sans text-[0.7rem] font-normal uppercase tracking-luxe text-mocha;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center rounded-full px-7 py-3.5 font-sans text-sm font-normal tracking-wide transition duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-cocoa focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+  }
+  .btn-primary {
+    @apply bg-cocoa text-ivory shadow-soft hover:-translate-y-0.5 hover:bg-mocha;
+  }
+  .btn-ghost {
+    @apply border border-cocoa/30 text-cocoa hover:-translate-y-0.5 hover:border-cocoa hover:bg-blush-100;
+  }
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
